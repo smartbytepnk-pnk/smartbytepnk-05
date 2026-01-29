@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smartbyte Computer Education</title>
+  <style>
+    :root {
+      --primary: #FF5555;
+      --secondary: #FF937E;
+      --accent: #C1E59F;
+      --light: #A3D78A;
+      --dark: #1f2933;
+      --bg: #f9fafb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 5px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    nav {
+      background: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav ul li {
+      margin: 10px 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--primary);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      color: var(--primary);
+    }
+
+    .section-title p {
+      color: #555;
+    }
+
+    .about {
+      background: white;
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .course-card {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+    }
+
+    .course-card h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      background: linear-gradient(135deg, var(--accent), var(--light));
+      padding: 40px 20px;
+      border-radius: 20px;
+      margin-top: 60px;
+      text-align: center;
+    }
+
+    .highlight h2 {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 40px 20px;
+      margin-top: 60px;
+    }
+
+    footer .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    footer h3 {
+      color: var(--secondary);
+      margin-bottom: 10px;
+    }
+
+    footer p, footer a {
+      font-size: 0.95rem;
+      color: #d1d5db;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Smartbyte Computer Education</h1>
+    <p>Since 2005 • Building Digital Skills for the Future</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about" class="container">
+    <div class="section-title">
+      <h2>About Us</h2>
+      <p>Trusted Computer Education Institute in Kalyan</p>
+    </div>
+    <div class="about">
+      <p>
+        <strong>Smartbyte Computer Education</strong> has been providing quality computer education since 2005. 
+        We focus on practical learning, industry-relevant skills, and student success.
+        Our experienced faculty ensures every student gains confidence and real-world knowledge.
+      </p>
+      <p style="margin-top: 15px;"><strong>Manager:</strong> Mrs. Kavita Deepak Gaikwad</p>
+    </div>
+  </section>
+
+  <section id="courses" class="container">
+    <div class="section-title">
+      <h2>Our Courses</h2>
+      <p>Learn Skills That Matter</p>
+    </div>
+    <div class="courses">
+      <div class="course-card"><h3>CCC</h3></div>
+      <div class="course-card"><h3>Tally</h3></div>
+      <div class="course-card"><h3>Advance Excel</h3></div>
+      <div class="course-card"><h3>Financial Modelling</h3></div>
+      <div class="course-card"><h3>Python</h3></div>
+      <div class="course-card"><h3>Web Development</h3></div>
+      <div class="course-card"><h3>C++</h3></div>
+      <div class="course-card"><h3>Java</h3></div>
+      <div class="course-card"><h3>Typing</h3></div>
+      <div class="course-card"><h3>Power BI</h3></div>
+      <div class="course-card"><h3>And Many More...</h3></div>
+    </div>
+
+    <div class="highlight">
+      <h2>Why Choose Smartbyte?</h2>
+      <p>✔ Experienced Faculty &nbsp; ✔ Practical Training &nbsp; ✔ Affordable Fees &nbsp; ✔ Career Guidance</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div>
+        <h3>Contact Us</h3>
+        <p>📞 9004295627</p>
+        <p>📧 smartbyte.pnk@gmail.com</p>
+      </div>
+      <div>
+        <h3>Address</h3>
+        <p>Opp. Apex Hospital,<br>
+        Parnaka, Tilak Chowk,<br>
+        Kalyan (W)</p>
+      </div>
+      <div>
+        <h3>Smartbyte Computer Education</h3>
+        <p>Professional • Reliable • Career-Oriented</p>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 Smartbyte Computer Education. All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

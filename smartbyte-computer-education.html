@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smartbyte Computer Education</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- ===== CSS ===== -->
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#F1E9E9;
+      color:#15173D;
+    }
+
+    header{
+      background:linear-gradient(135deg,#15173D,#982598);
+      color:#fff;
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:18px;
+      opacity:0.9;
+    }
+
+    section{
+      padding:60px 20px;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .title{
+      text-align:center;
+      font-size:32px;
+      color:#982598;
+      margin-bottom:30px;
+    }
+
+    .about{
+      background:#fff;
+      padding:40px;
+      border-radius:12px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .courses{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:20px;
+    }
+
+    .course{
+      background:#fff;
+      padding:20px;
+      border-left:6px solid #E491C9;
+      border-radius:10px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .course:hover{
+      transform:translateY(-6px);
+    }
+
+    .why{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .why-box{
+      background:linear-gradient(135deg,#982598,#E491C9);
+      color:white;
+      padding:30px;
+      border-radius:12px;
+      text-align:center;
+      font-weight:600;
+      font-size:18px;
+    }
+
+    footer{
+      background:#15173D;
+      color:white;
+      padding:40px 20px;
+      text-align:center;
+    }
+
+    footer p{
+      margin:8px 0;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp{
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      background:#25D366;
+      color:white;
+      padding:14px 18px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:600;
+      box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .whatsapp:hover{
+      opacity:0.9;
+    }
+
+    /* Scroll animation */
+    .hidden{
+      opacity:0;
+      transform:translateY(40px);
+      transition:all 0.8s ease;
+    }
+
+    .show{
+      opacity:1;
+      transform:translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Smartbyte Computer Education</h1>
+    <p>Professional IT & Computer Training Institute | Since 22 Years</p>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section>
+    <div class="container hidden">
+      <h2 class="title">About Smartbyte</h2>
+      <div class="about">
+        <p>
+          Smartbyte Computer Education is a leading computer training institute committed to providing high-quality, job-oriented education. With 22 years of experience and more than 50,000 students trained, we focus on practical learning, expert guidance, and industry-relevant skills to build successful careers in today’s digital era.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COURSES ===== -->
+  <section>
+    <div class="container hidden">
+      <h2 class="title">Courses We Offer</h2>
+      <div class="courses">
+        <div class="course">CCC</div>
+        <div class="course">AutoCAD</div>
+        <div class="course">Graphic Designing</div>
+        <div class="course">Digital Marketing</div>
+        <div class="course">Tally Prime</div>
+        <div class="course">Advance Excel</div>
+        <div class="course">Power BI</div>
+        <div class="course">Financial Modelling</div>
+        <div class="course">Python</div>
+        <div class="course">C & C++</div>
+        <div class="course">Java</div>
+        <div class="course">Cyber Security</div>
+        <div class="course">AI Developer</div>
+        <div class="course">Web Development</div>
+        <div class="course">And Many More…</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY JOIN ===== -->
+  <section>
+    <div class="container hidden">
+      <h2 class="title">Why Join Smartbyte</h2>
+      <div class="why">
+        <div class="why-box">⭐ Excellent Google Rating</div>
+        <div class="why-box">🎓 50,000+ Students Trained</div>
+        <div class="why-box">🏆 22 Years of Excellence</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <h3>Contact Us</h3>
+    <p>Email: smartbyte.pnk@gmail.com</p>
+    <p>Phone: 9004295627 / 7208749156</p>
+    <p>Shop No.5, Murlidhar Aali, Opp Apex Hospital, Parnaka, Tilak Chowk, Kalyan (West)</p>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a class="whatsapp" href="https://wa.me/919004295627" target="_blank">Chat on WhatsApp</a>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    const hiddenElements = document.querySelectorAll('.hidden');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+        }
+      });
+    });
+
+    hiddenElements.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
